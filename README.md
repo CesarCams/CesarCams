@@ -30,7 +30,7 @@ I explored oscillator-based gait generation and reinforcement learning in quadru
 | Project | Focus |
 | --- | --- |
 | [Thymio · Autonomous navigation](projects/thymio.md) | ArUco vision, Kalman filtering and A* replanning on a physical robot. [Try the planning example](examples/replan.py). |
-| [Model predictive control](projects/control.md) | Constrained optimization and reference tracking in a MATLAB rocket simulation. Code is private. |
+| [Model predictive control](projects/control.md) | Constrained optimization and reference tracking in a MATLAB rocket simulation. [MATLAB source code](projects/mpc/README.md) |
 | [SYCAMORE · Bike fleet allocation](projects/bike-sharing.md) | Multi-agent learning with station-level fairness constraints in a shared mobility network. [Project report (PDF)](https://github.com/CesarCams/CesarCams/blob/main/reports/Bike-fleet-allocation.pdf) · Code is private. |
 | [Learning by teaching](projects/applied-ml.md#learning-by-teaching) | Pronunciation assessment and speech synthesis for children teaching a virtual NAO robot. [Project report (PDF)](https://github.com/CesarCams/CesarCams/blob/main/reports/Learning-by-teaching.pdf) |
 
