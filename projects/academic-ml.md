@@ -20,6 +20,8 @@ We also explored running the chatbot on devices with limited memory. Quantizatio
 
 ## GAN training
 
+[PyTorch notebook](gan/Part_2_GAN.ipynb) · [Compare generated samples](gan/README.md)
+
 **Mathematics of Data · Generative adversarial networks**
 
 I explored two ways to constrain a critic during adversarial training. Weight clipping bounds individual parameter values. Spectral normalization rescales a weight matrix using its largest singular value. The experiments produced separate sets of generated images for comparing the two approaches.

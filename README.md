@@ -45,7 +45,7 @@ Why do horror films cluster in October? Our EPFL team explored seasonal patterns
 ## More experiments and code
 
 - [Twitter sentiment analysis](projects/twitter-sentiment.md) · [Classifier experiments](https://github.com/CesarCams/DigitalNomadie2) · [Transformer training scripts](https://github.com/CesarCams/Connection_to_scitas)
-- [GAN training](projects/academic-ml.md#gan-training) · Weight clipping and spectral normalization
+- [GAN training](projects/academic-ml.md#gan-training) · Weight clipping and spectral normalization · [PyTorch code and samples](projects/gan/README.md)
 - [Parallel programming in C](projects/parallel-programming.md) · [OpenMP and POSIX threads](https://github.com/CesarCams/parallel-programming-ITESM)
 
 I’m particularly interested in applying machine learning to ocean conservation, environmental monitoring and accessibility.
