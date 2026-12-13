@@ -20,4 +20,8 @@ I developed a turn-based simulation in which agents choose relocation actions. T
 
 I first tested the learning procedure on a small game, then examined log-linear learning and the CCRPG algorithm. The bike-sharing application let me compare learned decisions with a random baseline while tracking service quality and fairness separately.
 
+[Project report (PDF)](https://github.com/CesarCams/CesarCams/blob/main/reports/Bike-fleet-allocation.pdf)
+
+The simulation code and rental datasets are kept private.
+
 [Back to portfolio](../README.md)

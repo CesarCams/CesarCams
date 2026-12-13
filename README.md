@@ -8,10 +8,10 @@ I build models that interpret motion and speech. At Surf Eye, I took a surfing m
 
 | Project | My contribution |
 | --- | --- |
-| [Surf Eye · Action recognition](projects/surf-eye.md) | Built the annotation tool, trained temporal models on 3D poses and exported them to ONNX for real-time serving with Triton. |
+| [Surf Eye · Action recognition](projects/surf-eye.md) | Built the annotation tool, trained temporal models on 3D poses and exported them to ONNX for real-time serving with Triton. Code is private. |
 | [INESC-ID · AMALIA-Fala](projects/amalia.md) | Trained a projector connecting a speech encoder to an LLM and evaluated transcription across domains. [Master’s thesis (PDF)](https://github.com/CesarCams/CesarCams/blob/main/reports/AMALIA-thesis.pdf) |
 | [EPFL Study Companion · Academic chatbot](projects/academic-ml.md#epfl-study-companion) | Our team fine-tuned T5-small for scientific questions, aligned answers with preference data and evaluated a quantized model. [Final report (PDF)](https://github.com/CesarCams/CesarCams/blob/main/reports/EPFL-Study-Companion.pdf) |
-| [Surf Eye · Re-identification](projects/surf-eye.md#surfer-re-identification) | Prepared data and benchmarked models for matching surfers across video sequences. |
+| [Surf Eye · Re-identification](projects/surf-eye.md#surfer-re-identification) | Prepared data and benchmarked models for matching surfers across video sequences. Code is private. |
 | [Light in Derm · Optical sensors](projects/applied-ml.md#light-in-derm) | Tested whether classifiers generalized to measurements from previously unseen devices. |
 
 ## Robotics and control
@@ -29,9 +29,9 @@ I explored oscillator-based gait generation and reinforcement learning in quadru
 | Project | Focus |
 | --- | --- |
 | [Thymio · Autonomous navigation](projects/thymio.md) | ArUco vision, Kalman filtering and A* replanning on a physical robot. [Try the planning example](examples/replan.py). |
-| [Model predictive control](projects/control.md) | Constrained optimization and reference tracking in a MATLAB rocket simulation. |
-| [SYCAMORE · Bike fleet allocation](projects/bike-sharing.md) | Multi-agent learning with station-level fairness constraints in a shared mobility network. |
-| [Learning by teaching](projects/applied-ml.md#learning-by-teaching) | Pronunciation assessment and speech synthesis for children teaching a virtual NAO robot. |
+| [Model predictive control](projects/control.md) | Constrained optimization and reference tracking in a MATLAB rocket simulation. Code is private. |
+| [SYCAMORE · Bike fleet allocation](projects/bike-sharing.md) | Multi-agent learning with station-level fairness constraints in a shared mobility network. [Project report (PDF)](https://github.com/CesarCams/CesarCams/blob/main/reports/Bike-fleet-allocation.pdf) · Code is private. |
+| [Learning by teaching](projects/applied-ml.md#learning-by-teaching) | Pronunciation assessment and speech synthesis for children teaching a virtual NAO robot. [Project report (PDF)](https://github.com/CesarCams/CesarCams/blob/main/reports/Learning-by-teaching.pdf) |
 
 ## Applied Data Analysis · Hollywood’s release calendar
 

@@ -18,4 +18,6 @@ I integrated Azure Speech pronunciation assessment and text-to-speech. Phoneme-l
 
 The pilot involved 13 children and 8 adults. Its scope was to explore how people used the application. Establishing long-term learning gains would require a separate study.
 
+[Project report (PDF)](https://github.com/CesarCams/CesarCams/blob/main/reports/Learning-by-teaching.pdf)
+
 [Back to portfolio](../README.md)

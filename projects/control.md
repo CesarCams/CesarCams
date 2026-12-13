@@ -14,4 +14,6 @@ The rocket simulation project on my CV was an exercise in constrained optimizati
 
 **Can the optimizer still find a feasible solution at the next time step?** A low cost over the current prediction window alone cannot answer that question. This project connected the optimization problems I studied in class with the practical need to make repeated decisions under constraints.
 
+The project code is private.
+
 [Back to portfolio](../README.md)
