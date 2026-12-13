@@ -18,7 +18,9 @@ I work on computer vision and speech recognition. At Surf Eye, I built a system 
 
 ## Public code
 
-- [Twitter sentiment analysis](https://github.com/CesarCams/DigitalNomadie2) — Compare GloVe, MiniLM and Twitter RoBERTa. [Training and inference scripts](https://github.com/CesarCams/Connection_to_scitas) accompany the notebooks.
-- [Parallel programming in C](https://github.com/CesarCams/parallel-programming-ITESM) — OpenMP and POSIX threads from my exchange at Tecnológico de Monterrey.
+| Project | What to explore | Source |
+| --- | --- | --- |
+| [Twitter sentiment analysis](projects/twitter-sentiment.md) | Compare fixed embeddings with end-to-end transformer fine-tuning. | [Experiments](https://github.com/CesarCams/DigitalNomadie2) · [Training](https://github.com/CesarCams/Connection_to_scitas) |
+| [Parallel programming in C](projects/parallel-programming.md) | Compare serial and OpenMP matrix multiplication and explore POSIX threads. | [C examples](https://github.com/CesarCams/parallel-programming-ITESM) |
 
-I’m particularly interested in applying machine learning to ocean conservation, environmental monitoring and accessibility. The professional project notes describe my work without publishing proprietary code, data or model weights.
+I’m particularly interested in applying machine learning to ocean conservation, environmental monitoring and accessibility.
