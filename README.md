@@ -6,59 +6,59 @@ I build models that interpret motion and speech. At Surf Eye, I took a surfing m
 
 ## Professional experience
 
-| Project | My contribution |
-| --- | --- |
-| [Surf Eye · Action recognition](projects/surf-eye.md) | Built the annotation tool, trained temporal models on 3D poses and exported them to ONNX for real-time serving with Triton. Code is private. |
-| [Surf Eye · Re-identification](projects/surf-eye.md#surfer-re-identification) | Prepared data and benchmarked models for matching surfers across video sequences. Code is private. |
-| [INESC-ID · AMALIA-Fala](projects/amalia.md) | Trained a projector connecting a speech encoder to an LLM and evaluated transcription across domains. [Master’s thesis (PDF)](https://github.com/CesarCams/CesarCams/blob/main/reports/AMALIA-thesis.pdf) |
-| [Light in Derm · Optical sensors](projects/applied-ml.md#light-in-derm) | Tested whether classifiers generalized to measurements from previously unseen devices. |
+**Surf Eye · Computer vision for surfing**  
+I built annotation tools, trained temporal models on 3D poses and deployed the maneuver classifier using ONNX and NVIDIA Triton. I also benchmarked models for matching surfers across videos. The code, footage and model weights are private.
+
+[Maneuver recognition](https://github.com/CesarCams/CesarCams/blob/main/projects/surf-eye.md#maneuver-recognition) · [Surfer re-identification](https://github.com/CesarCams/CesarCams/blob/main/projects/surf-eye.md#surfer-re-identification)
+
+**INESC-ID · AMALIA-Fala**  
+For my master’s thesis, I trained a projector to connect a speech encoder to a Portuguese language model. I evaluated transcription across domains and Portuguese varieties.
+
+[Project overview](https://github.com/CesarCams/CesarCams/blob/main/projects/amalia.md) · [Thesis (PDF)](https://github.com/CesarCams/CesarCams/blob/main/reports/AMALIA-thesis.pdf) · [Speech models](https://huggingface.co/collections/amalia-llm/amalia-fala)
+
+**Light in Derm · Optical sensors**  
+I tested whether classifiers trained on multichannel optical measurements could generalize to devices they had never seen.
+
+[How I evaluated the models](https://github.com/CesarCams/CesarCams/blob/main/projects/applied-ml.md#light-in-derm)
 
 ## EPFL Study Companion · Academic chatbot
 
-**[Read the project report (PDF)](https://github.com/CesarCams/CesarCams/blob/main/reports/EPFL-Study-Companion.pdf)**
+Could a compact language model answer multiple-choice questions from EPFL courses? Our team fine-tuned T5-small on scientific questions and used direct preference optimization. Quantization reduced the model size from **242 MB to 98 MB**, while accuracy fell from **32% to 29.99%**.
 
-Could a compact language model answer multiple-choice questions from EPFL courses? Our team fine-tuned T5-small on scientific questions and used direct preference optimization to improve its answers. Quantization reduced the model size from **242 MB to 98 MB**, with a drop of about two percentage points in accuracy.
-
-[Explore the training pipeline and evaluation](projects/academic-ml.md#epfl-study-companion)
+[Project report (PDF)](https://github.com/CesarCams/CesarCams/blob/main/reports/EPFL-Study-Companion.pdf) · [Training and evaluation](https://github.com/CesarCams/CesarCams/blob/main/projects/academic-ml.md#epfl-study-companion)
 
 ## Applied Data Analysis · Hollywood’s release calendar
 
-**[Explore the interactive data story — And if we were in a time loop?](https://jdrouet27.github.io/ada-template-website_Dat4k/)**
+Why do horror films cluster in October? In *And if we were in a time loop?*, our EPFL team explored seasonal patterns in film genres and box-office revenue. We found clear patterns across genres, but predicting an individual movie’s release season from its plot and metadata proved much harder.
 
-Why do horror films cluster in October? Our EPFL team explored seasonal patterns in film genres and box-office revenue, then tested whether plot summaries and metadata could predict a movie’s release season. Some genre patterns were easy to spot, but predicting individual releases proved much harder.
-
-[Read the analysis on GitHub](https://github.com/jdrouet27/ada-template-website_Dat4k/blob/HEAD/index.md)
+[Explore the interactive story](https://jdrouet27.github.io/ada-template-website_Dat4k/) · [Website source](https://github.com/jdrouet27/ada-template-website_Dat4k)
 
 ## GAN training · Generating clothing images
 
-**[Open the PyTorch notebook](projects/gan/Part_2_GAN.ipynb)**
+I trained a Wasserstein GAN on Fashion-MNIST to compare two ways of constraining the critic. Weight clipping limits individual parameters. Spectral normalization rescales a weight matrix. The image grids show samples from both runs after **50 epochs**.
 
-How does the way we constrain a Wasserstein GAN’s critic affect the images it generates? I trained on Fashion-MNIST using two approaches. Weight clipping limits each parameter individually, while spectral normalization rescales an entire weight matrix. The sample grids show what each model generated after 50 epochs.
-
-[Compare the generated images and run the experiments](projects/gan/README.md)
+[PyTorch notebook](https://github.com/CesarCams/CesarCams/blob/main/projects/gan/Part_2_GAN.ipynb) · [Compare generated images](https://github.com/CesarCams/CesarCams/blob/main/projects/gan/README.md) · [Method](https://github.com/CesarCams/CesarCams/blob/main/projects/academic-ml.md#gan-training)
 
 ## Robotics and control
 
-<a href="https://github.com/CesarCams/CesarCams/blob/main/projects/legged-robotics.md"><img align="right" width="300" src="https://raw.githubusercontent.com/CesarCams/CesarCams/main/assets/trot.gif" alt="Simulated quadruped trotting onto an incline"></a>
+### Legged locomotion
 
-**[Legged locomotion](projects/legged-robotics.md)**
+I explored oscillator-based gait generation and reinforcement learning in quadruped simulation. The clip shows a robot trotting onto an incline under the control of coupled oscillators.
 
-I explored oscillator-based gait generation and reinforcement learning in quadruped simulation. The clip shows a trot controlled by coupled oscillators as the robot reaches an incline.
+<a href="https://github.com/CesarCams/CesarCams/blob/main/projects/legged-robotics.md"><img width="360" src="https://raw.githubusercontent.com/CesarCams/CesarCams/main/assets/trot.gif" alt="Simulated quadruped trotting onto an incline"></a>
 
-[Explore the gait experiments and bipedal walking project →](projects/legged-robotics.md)
+[Gait experiments and bipedal walking](https://github.com/CesarCams/CesarCams/blob/main/projects/legged-robotics.md)
 
-<br clear="right">
+### Navigation, control and applied research
 
-| Project | Focus |
-| --- | --- |
-| [Thymio · Autonomous navigation](projects/thymio.md) | ArUco vision, Kalman filtering and A* replanning on a physical robot. [Try the planning example](examples/replan.py). |
-| [Model predictive control](projects/control.md) | Constrained optimization and reference tracking in a MATLAB rocket simulation. [MATLAB source code](projects/mpc/README.md) |
-| [SYCAMORE · Bike fleet allocation](projects/bike-sharing.md) | Multi-agent learning with station-level fairness constraints in a shared mobility network. [Project report (PDF)](https://github.com/CesarCams/CesarCams/blob/main/reports/Bike-fleet-allocation.pdf) · Code is private. |
-| [Learning by teaching](projects/applied-ml.md#learning-by-teaching) | Pronunciation assessment and speech synthesis for children teaching a virtual NAO robot. [Project report (PDF)](https://github.com/CesarCams/CesarCams/blob/main/reports/Learning-by-teaching.pdf) |
+- **[Thymio navigation](https://github.com/CesarCams/CesarCams/blob/main/projects/thymio.md)** combines ArUco vision, Kalman filtering and A* replanning on a physical robot. [Try the planning example](https://github.com/CesarCams/CesarCams/blob/main/examples/replan.py)
+- **[Model predictive control](https://github.com/CesarCams/CesarCams/blob/main/projects/control.md)** covers constrained optimization and reference tracking in a rocket simulation. [MATLAB code](https://github.com/CesarCams/CesarCams/blob/main/projects/mpc/README.md)
+- **[Bike fleet allocation](https://github.com/CesarCams/CesarCams/blob/main/projects/bike-sharing.md)** explores multi-agent learning with fairness constraints at each station. The code is private. [SYCAMORE report (PDF)](https://github.com/CesarCams/CesarCams/blob/main/reports/Bike-fleet-allocation.pdf)
+- **[Learning by teaching](https://github.com/CesarCams/CesarCams/blob/main/projects/applied-ml.md#learning-by-teaching)** uses pronunciation assessment and speech synthesis to help children teach a virtual NAO robot. [CHILI report (PDF)](https://github.com/CesarCams/CesarCams/blob/main/reports/Learning-by-teaching.pdf)
 
 ## More experiments and code
 
-- [Twitter sentiment analysis](projects/twitter-sentiment.md) · [Classifier experiments](https://github.com/CesarCams/DigitalNomadie2) · [Transformer training scripts](https://github.com/CesarCams/Connection_to_scitas)
-- [Parallel programming in C](projects/parallel-programming.md) · [OpenMP and POSIX threads](https://github.com/CesarCams/parallel-programming-ITESM)
+- [Twitter sentiment analysis](https://github.com/CesarCams/CesarCams/blob/main/projects/twitter-sentiment.md) · [Classifier experiments](https://github.com/CesarCams/DigitalNomadie2) · [Transformer training scripts](https://github.com/CesarCams/Connection_to_scitas)
+- [Parallel programming in C](https://github.com/CesarCams/CesarCams/blob/main/projects/parallel-programming.md) · [OpenMP and POSIX threads](https://github.com/CesarCams/parallel-programming-ITESM)
 
 I’m particularly interested in applying machine learning to ocean conservation, environmental monitoring and accessibility.

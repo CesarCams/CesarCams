@@ -24,3 +24,5 @@ python -m jupyterlab Part_2_GAN.ipynb
 Run the cells in order. The training helper downloads Fashion-MNIST on first use. The notebook selects CUDA, Apple MPS or CPU. To compare methods, restart the kernel, change `mode` from `weight_clip` to `spectral_norm` and rerun. Each run writes images to its own directory.
 
 Adapted from the MathsOfData2 coursework notebook with the accompanying course utilities.
+
+[Back to portfolio](../../README.md)
