@@ -1,26 +1,44 @@
 # César Camus-Emschwiller
 
-**Machine learning engineer · Lisbon, Portugal · MSc Robotics, EPFL**
+**Machine learning engineer · MSc in Robotics, EPFL · Lisbon, Portugal**
 
-I work on computer vision and speech recognition. At Surf Eye, I built a system that recognizes surfing maneuvers from sequences of 3D poses. At INESC-ID, I worked on giving AMALIA, the Portuguese language model, the ability to transcribe speech.
+I build models that interpret motion and speech. At Surf Eye, I took a surfing maneuver classifier from data annotation to real-time inference. At INESC-ID, I worked on European Portuguese speech recognition for AMALIA.
 
-[Speech models on Hugging Face](https://huggingface.co/collections/amalia-llm/amalia-fala) · [Sentiment classification code](https://github.com/CesarCams/DigitalNomadie2)
+[Speech models](https://huggingface.co/collections/amalia-llm/amalia-fala) · [ML experiments](https://github.com/CesarCams/DigitalNomadie2) · [Runnable robotics example](https://github.com/CesarCams/CesarCams/blob/main/examples/replan.py)
 
-## Selected work
+## Machine learning in practice
 
 | Project | My contribution |
 | --- | --- |
-| [Surf Eye · Maneuver recognition](projects/surf-eye.md) | Built the annotation tool, managed retraining, evaluated temporal models and exported models to ONNX for real-time inference with Triton. |
-| [INESC-ID · AMALIA-Fala](projects/amalia.md) | Trained a projector to connect a speech encoder to an LLM and evaluated European Portuguese transcription across domains. |
-| [Surf Eye · Surfer re-identification](projects/surf-eye.md#surfer-re-identification) | Prepared and annotated data, benchmarked models and evaluated identity matching across video sequences. |
-| [Light in Derm · Optical sensing](projects/applied-ml.md#light-in-derm) | Evaluated classifiers on data from held-out devices for an embedded skincare application. |
-| [EPFL · Learning by teaching](projects/applied-ml.md#learning-by-teaching) | Integrated pronunciation assessment and speech synthesis into a language-learning app where children teach a virtual robot. |
+| [Surf Eye · Action recognition](projects/surf-eye.md) | Built the annotation tool, trained temporal models on 3D poses and exported them to ONNX for real-time serving with Triton. |
+| [INESC-ID · AMALIA-Fala](projects/amalia.md) | Trained a projector connecting a speech encoder to an LLM and evaluated transcription across domains. |
+| [Surf Eye · Re-identification](projects/surf-eye.md#surfer-re-identification) | Prepared data and benchmarked models for matching surfers across video sequences. |
+| [Light in Derm · Optical sensors](projects/applied-ml.md#light-in-derm) | Tested whether classifiers generalized to measurements from previously unseen devices. |
 
-## Public code
+## Robotics and control
 
-| Project | What to explore | Source |
-| --- | --- | --- |
-| [Twitter sentiment analysis](projects/twitter-sentiment.md) | Compare fixed embeddings with end-to-end transformer fine-tuning. | [Experiments](https://github.com/CesarCams/DigitalNomadie2) · [Training](https://github.com/CesarCams/Connection_to_scitas) |
-| [Parallel programming in C](projects/parallel-programming.md) | Compare serial and OpenMP matrix multiplication and explore POSIX threads. | [C examples](https://github.com/CesarCams/parallel-programming-ITESM) |
+<a href="https://github.com/CesarCams/CesarCams/blob/main/projects/legged-robotics.md"><img align="right" width="300" src="https://raw.githubusercontent.com/CesarCams/CesarCams/main/assets/trot.gif" alt="Simulated quadruped trotting onto an incline"></a>
+
+**[Legged locomotion](projects/legged-robotics.md)**
+
+I explored oscillator-based gait generation and reinforcement learning in quadruped simulation. The clip shows a trot controlled by coupled oscillators as the robot reaches an incline.
+
+[Explore the gait experiments and bipedal walking project →](projects/legged-robotics.md)
+
+<br clear="right">
+
+| Project | Focus |
+| --- | --- |
+| [Thymio · Autonomous navigation](projects/thymio.md) | ArUco vision, Kalman filtering and A* replanning on a physical robot. [Try the planning example](examples/replan.py). |
+| [Model predictive control](projects/control.md) | Constrained optimization and reference tracking in a MATLAB rocket simulation. |
+| [SYCAMORE · Bike fleet allocation](projects/bike-sharing.md) | Multi-agent learning with station-level fairness constraints in a shared mobility network. |
+| [Learning by teaching](projects/applied-ml.md#learning-by-teaching) | Pronunciation assessment and speech synthesis for children teaching a virtual NAO robot. |
+
+## More experiments and code
+
+- [Twitter sentiment analysis](projects/twitter-sentiment.md) · [Classifier experiments](https://github.com/CesarCams/DigitalNomadie2) · [Transformer training scripts](https://github.com/CesarCams/Connection_to_scitas)
+- [EPFL Study Companion](projects/academic-ml.md#epfl-study-companion) · Scientific question answering and preference optimization with T5-small
+- [GAN training](projects/academic-ml.md#gan-training) · Weight clipping and spectral normalization
+- [Parallel programming in C](projects/parallel-programming.md) · [OpenMP and POSIX threads](https://github.com/CesarCams/parallel-programming-ITESM)
 
 I’m particularly interested in applying machine learning to ocean conservation, environmental monitoring and accessibility.
