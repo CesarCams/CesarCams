@@ -4,14 +4,15 @@
 
 I build models that interpret motion and speech. At Surf Eye, I took a surfing maneuver classifier from data annotation to real-time inference. At INESC-ID, I worked on European Portuguese speech recognition for AMALIA.
 
-[Speech models](https://huggingface.co/collections/amalia-llm/amalia-fala) · [ML experiments](https://github.com/CesarCams/DigitalNomadie2) · [Runnable robotics example](https://github.com/CesarCams/CesarCams/blob/main/examples/replan.py)
+[ADA · Explore the film data story](https://jdrouet27.github.io/ada-template-website_Dat4k/) · [Speech models](https://huggingface.co/collections/amalia-llm/amalia-fala) · [ML experiments](https://github.com/CesarCams/DigitalNomadie2) · [Runnable robotics example](https://github.com/CesarCams/CesarCams/blob/main/examples/replan.py)
 
 ## Machine learning in practice
 
 | Project | My contribution |
 | --- | --- |
 | [Surf Eye · Action recognition](projects/surf-eye.md) | Built the annotation tool, trained temporal models on 3D poses and exported them to ONNX for real-time serving with Triton. |
-| [INESC-ID · AMALIA-Fala](projects/amalia.md) | Trained a projector connecting a speech encoder to an LLM and evaluated transcription across domains. |
+| [INESC-ID · AMALIA-Fala](projects/amalia.md) | Trained a projector connecting a speech encoder to an LLM and evaluated transcription across domains. [Master’s thesis (PDF)](https://github.com/CesarCams/CesarCams/blob/main/reports/AMALIA-thesis.pdf) |
+| [EPFL Study Companion · Academic chatbot](projects/academic-ml.md#epfl-study-companion) | Our team fine-tuned T5-small for scientific questions, aligned answers with preference data and evaluated a quantized model. [Final report (PDF)](https://github.com/CesarCams/CesarCams/blob/main/reports/EPFL-Study-Companion.pdf) |
 | [Surf Eye · Re-identification](projects/surf-eye.md#surfer-re-identification) | Prepared data and benchmarked models for matching surfers across video sequences. |
 | [Light in Derm · Optical sensors](projects/applied-ml.md#light-in-derm) | Tested whether classifiers generalized to measurements from previously unseen devices. |
 
@@ -34,10 +35,17 @@ I explored oscillator-based gait generation and reinforcement learning in quadru
 | [SYCAMORE · Bike fleet allocation](projects/bike-sharing.md) | Multi-agent learning with station-level fairness constraints in a shared mobility network. |
 | [Learning by teaching](projects/applied-ml.md#learning-by-teaching) | Pronunciation assessment and speech synthesis for children teaching a virtual NAO robot. |
 
+## Applied Data Analysis · Hollywood’s release calendar
+
+**[Explore the interactive data story — And if we were in a time loop?](https://jdrouet27.github.io/ada-template-website_Dat4k/)**
+
+Why do horror films cluster in October? Our EPFL team explored seasonal patterns in film genres and box-office revenue, then tested whether plot summaries and metadata could predict a movie’s release season. Some genre patterns were easy to spot, but predicting individual releases proved much harder.
+
+[Read the analysis on GitHub](https://github.com/jdrouet27/ada-template-website_Dat4k/blob/HEAD/index.md)
+
 ## More experiments and code
 
 - [Twitter sentiment analysis](projects/twitter-sentiment.md) · [Classifier experiments](https://github.com/CesarCams/DigitalNomadie2) · [Transformer training scripts](https://github.com/CesarCams/Connection_to_scitas)
-- [EPFL Study Companion](projects/academic-ml.md#epfl-study-companion) · Scientific question answering and preference optimization with T5-small
 - [GAN training](projects/academic-ml.md#gan-training) · Weight clipping and spectral normalization
 - [Parallel programming in C](projects/parallel-programming.md) · [OpenMP and POSIX threads](https://github.com/CesarCams/parallel-programming-ITESM)
 

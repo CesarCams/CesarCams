@@ -2,7 +2,9 @@
 
 ## EPFL Study Companion
 
-**Team project · Natural language processing · T5-small**
+**Academic chatbot · EPFL team project · T5-small**
+
+[Read the final report — The EPFL Study Companion: AI-Powered Academic Assistance (PDF, 9 pages)](../reports/EPFL-Study-Companion.pdf)
 
 Our team investigated how to adapt a compact model to multiple-choice questions about EPFL course material. We separated the task into three stages.
 
@@ -11,6 +13,10 @@ Our team investigated how to adapt a compact model to multiple-choice questions 
 3. Fine-tuning for single-letter responses to multiple-choice questions.
 
 Our final model achieved **32% accuracy on the project’s EPFL test set**, exceeding the T5-base comparison reported in our study. This measures answer selection on that particular test set. It leaves open how well the model could explain a solution to a student.
+
+### Deployment trade-off
+
+We also explored running the chatbot on devices with limited memory. Quantization reduced the model size from **242 MB to 98 MB**. Multiple-choice accuracy fell from **32% to 29.99%**, a drop of 2.01 percentage points.
 
 ## GAN training
 
