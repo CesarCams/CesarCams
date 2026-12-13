@@ -4,8 +4,6 @@
 
 I build models that interpret motion and speech. At Surf Eye, I took a surfing maneuver classifier from data annotation to real-time inference. At INESC-ID, I worked on European Portuguese speech recognition for AMALIA.
 
-[Speech models](https://huggingface.co/collections/amalia-llm/amalia-fala) 
-
 ## Machine learning in practice
 
 | Project | My contribution |
