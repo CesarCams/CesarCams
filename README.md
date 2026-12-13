@@ -9,10 +9,11 @@ I build models that interpret motion and speech. At Surf Eye, I took a surfing m
 | Project | My contribution |
 | --- | --- |
 | [Surf Eye · Action recognition](projects/surf-eye.md) | Built the annotation tool, trained temporal models on 3D poses and exported them to ONNX for real-time serving with Triton. Code is private. |
-| [INESC-ID · AMALIA-Fala](projects/amalia.md) | Trained a projector connecting a speech encoder to an LLM and evaluated transcription across domains. [Master’s thesis (PDF)](https://github.com/CesarCams/CesarCams/blob/main/reports/AMALIA-thesis.pdf) |
-| [EPFL Study Companion · Academic chatbot](projects/academic-ml.md#epfl-study-companion) | Our team fine-tuned T5-small for scientific questions, aligned answers with preference data and evaluated a quantized model. [Final report (PDF)](https://github.com/CesarCams/CesarCams/blob/main/reports/EPFL-Study-Companion.pdf) |
 | [Surf Eye · Re-identification](projects/surf-eye.md#surfer-re-identification) | Prepared data and benchmarked models for matching surfers across video sequences. Code is private. |
+| [INESC-ID · AMALIA-Fala](projects/amalia.md) | Trained a projector connecting a speech encoder to an LLM and evaluated transcription across domains. [Master’s thesis (PDF)](https://github.com/CesarCams/CesarCams/blob/main/reports/AMALIA-thesis.pdf) |
 | [Light in Derm · Optical sensors](projects/applied-ml.md#light-in-derm) | Tested whether classifiers generalized to measurements from previously unseen devices. |
+| [EPFL Study Companion · Academic chatbot](projects/academic-ml.md#epfl-study-companion) | Our team fine-tuned T5-small for scientific questions, aligned answers with preference data and evaluated a quantized model. [Final report (PDF)](https://github.com/CesarCams/CesarCams/blob/main/reports/EPFL-Study-Companion.pdf) |
+
 
 ## Robotics and control
 
